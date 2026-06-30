@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>ORNEKİŞ | Endüstriyel Fırça Sanayi</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script defer src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    <style>
+        body { background-color: #1e293b; color: #f1f5f9; }
+        .soft-card { background-color: #334155; border: 1px solid #475569; }
+    </style>
+</head>
+<body>
+
+    <nav class="px-12 py-8 border-b border-slate-700 flex justify-between items-center">
+        <div class="text-3xl font-black text-white">ORNEKİŞ</div>
+    </nav>
+
+    <header class="px-12 py-10" x-data="{ activeSlide: 1 }">
+        <div class="relative w-full h-[500px] overflow-hidden rounded-3xl bg-slate-800">
+            <div x-show="activeSlide === 1" class="absolute inset-0 bg-cover bg-center flex items-center p-16" style="background-image: url('Resimler/Slider1.jpg');">
+                <div class="bg-black/60 p-8 rounded-2xl"><h1 class="text-5xl font-bold">Endüstriyel Çözümler</h1></div>
+            </div>
+            <div x-show="activeSlide === 2" class="absolute inset-0 bg-cover bg-center flex items-center p-16" style="background-image: url('Resimler/Slider2.jpg');">
+                <div class="bg-black/60 p-8 rounded-2xl"><h1 class="text-5xl font-bold">Yüksek Performanslı İmalat</h1></div>
+            </div>
+        </div>
+    </header>
+
+    <section class="px-12 py-10 grid grid-cols-1 md:grid-cols-3 gap-10">
+        <div class="soft-card p-6 rounded-3xl hover:border-orange-600 transition">
+            <img src="Resimler/Ram.jpg" class="w-full h-48 object-cover rounded-xl mb-4">
+            <h3 class="text-xl font-bold">RAM Fırçaları</h3>
+        </div>
+        <div class="soft-card p-6 rounded-3xl hover:border-orange-600 transition">
+            <img src="Resimler/Silindir.jpg" class="w-full h-48 object-cover rounded-xl mb-4">
+            <h3 class="text-xl font-bold">Silindir Fırçalar</h3>
+        </div>
+        <div class="soft-card p-6 rounded-3xl hover:border-orange-600 transition">
+            <img src="Resimler/Teknik.jpg" class="w-full h-48 object-cover rounded-xl mb-4">
+            <h3 class="text-xl font-bold">Teknik Fırçalar</h3>
+        </div>
+    </section>
+
+    <section class="px-12 py-10">
+        <div class="soft-card p-10 rounded-3xl grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+            <div>
+                <h4 class="text-slate-400 uppercase text-xs font-bold tracking-widest mb-2">Telefon</h4>
+                <p class="text-xl font-bold text-white">+90 (224) XXX XX XX</p>
+            </div>
+            <div>
+                <h4 class="text-slate-400 uppercase text-xs font-bold tracking-widest mb-2">E-posta</h4>
+                <p class="text-xl font-bold text-white">info@ornekis.com</p>
+            </div>
+            <div>
+                <h4 class="text-slate-400 uppercase text-xs font-bold tracking-widest mb-2">Adres</h4>
+                <p class="text-xl font-bold text-white">Bursa, Türkiye</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-16 text-center text-slate-500 border-t border-slate-700">
+        <p>ORNEKİŞ &copy; 2026 | Tüm hakları saklıdır.</p>
+    </footer>
+
+</body>
+</html>
